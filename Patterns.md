@@ -38,7 +38,7 @@ var john = User('John');
 john.greet('howdy!'); // logs 'John says "howdy!"' to console
 ```
 
-Pretty straight forward, right? You can hand over the `user.greet`-method as is as a callback, no binding needed. Downside of this is that's it's (slower)[http://jsperf.com/rethink-js-constructor-comparison] than the upper version. This only kicks in, if you have a lot of items to construct. We are currently working on a more meaningful performance test. We think the performance loss is not as high in real world use cases since using the constructed instances takes greater space than constructing them.
+Pretty straight forward, right? You can hand over the `user.greet`-method as is as a callback, no binding needed. Downside of this is that's it's [slower](http://jsperf.com/rethink-js-constructor-comparison) than the upper version. This only kicks in, if you have a lot of items to construct. We are currently working on a more meaningful performance test. We think the performance loss is not as high in real world use cases since using the constructed instances takes greater space than constructing them.
 
 ## inheritance
 
