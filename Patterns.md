@@ -42,4 +42,61 @@ Pretty straight forward, right? You can hand over the `user.greet`-method as is 
 
 ## inheritance
 
+Again, here is the standard way of doing **JS**.
+
+```javascript
+
+// standard js
+
+function User(name) {
+  this.name = name;
+}
+
+User.prototype.greet = function(getting) {
+  console.log(this.name + ' says "' + (greeting || 'hi!') + '"')
+}
+
+function Pirate(name) {
+  User.call(this, name);
+}
+Pirate.prototype = Object.create(User.prototype)
+
+Pirate.prototype.greet = function() {
+  return User.greet.call(this, 'Aye!')  
+}
+
+var john = new Pirate('John');
+john.greet(); // logs 'John says "aye!"' to console
+```
+
+And now the version without `prototype` an `new`.
+
+```javascript
+// rethink.js
+
+function User(name) {
+  var user = {
+    name: name
+  }
+  user.greet = function(getting) {
+    console.log(user.name + ' says "' + (greeting || 'hi!') + '"')
+  }
+  return user;
+}
+
+function Pirate(name) {
+  var pirate = RethinkUser(name);
+  superGreet = pirate.greet;
+  pirate.greet = function() {
+    console.log(superGreet('Aye!'));
+  };
+  return pirate;
+}
+
+var john = Pirate('John');
+john.greet(); // logs 'John says "Aye!"' to console
+```
+
+The readability has much improved here. Sadly the performance is also worse [here](http://jsperf.com/rethink-js-inheritance-comparison) but only matters when you create a lot (>1000) of items.
+
 ## type-checking
