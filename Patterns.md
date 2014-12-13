@@ -86,7 +86,7 @@ function User(name) {
 
 function Pirate(name) {
   var pirate = RethinkUser(name);
-  superGreet = pirate.greet;
+  var superGreet = pirate.greet;
   pirate.greet = function() {
     console.log(superGreet('Aye!'));
   };
