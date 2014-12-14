@@ -19,7 +19,7 @@ var john = new User('John');
 john.greet('howdy!'); // logs 'John says "howdy!"' to console
 ```
 
-So how can we do this without `prototype` an `new`.
+So how can we do this without `prototype` and `new`.
 
 ```javascript
 // rethink.js
@@ -85,10 +85,10 @@ function User(name) {
 }
 
 function Pirate(name) {
-  var pirate = RethinkUser(name);
+  var pirate = User(name);
   var superGreet = pirate.greet;
   pirate.greet = function() {
-    console.log(superGreet('Aye!'));
+    superGreet('Aye!');
   };
   return pirate;
 }
