@@ -41,7 +41,7 @@ User.prototype = new (function(){
   }
 
   this.sharedProp = 'baz'
-}();
+})();
 ```
 
 We can modify this to not use ```new``` and less ```this```:
@@ -67,7 +67,7 @@ User.prototype = (function(){
    sharedProp: sharedProp,
    greet: greet
   }
-}();
+})();
 ```
 
 Performance of these methods is not very different at all.
