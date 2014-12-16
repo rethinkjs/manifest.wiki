@@ -24,7 +24,7 @@ john.sharedProp // 'baz'
 
 Another downside of beeing verbose is that we cannot use private functions or variables within methods defined this way.
 
-Instead we can use a closure to define our prototpye:
+Instead we can use a closure to define our prototype:
 
 ```javascript
 // almost rethink.js
