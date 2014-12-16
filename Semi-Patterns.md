@@ -70,4 +70,4 @@ User.prototype = (function(){
 })();
 ```
 
-Performance of these methods is not very different at all.
+Performance of these methods is [not very different](http://jsperf.com/rethink-js-prototype-comparison) at all.
