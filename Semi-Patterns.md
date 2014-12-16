@@ -44,7 +44,7 @@ User.prototype = new (function(){
 }();
 ```
 
-We can modify this to not use ```new``` and ```this```:
+We can modify this to not use ```new``` and less ```this```:
 
 ```javascript
 // rethink.js
