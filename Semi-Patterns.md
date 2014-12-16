@@ -22,7 +22,7 @@ john.greet('howdy!'); // logs 'John says "howdy!"' to console
 john.sharedProp // 'baz'
 ```
 
-Another downside of beeing verbose is that we cannot use private functions or variables within methods defined this way.
+Despite beeing verbose another downside is that we cannot use private functions or variables within methods defined this way.
 
 Instead we can use a closure to define our prototype:
 
