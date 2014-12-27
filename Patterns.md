@@ -113,9 +113,9 @@ function Saveable(thing) {
 }
 
 function User(name) {
-  user = {
+  var user = {
     name: name
-  }
+  };
   Saveable(user);
 }
 
