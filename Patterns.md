@@ -101,4 +101,26 @@ john.greet(); // logs 'John says "Aye!"' to console
 
 The readability has much improved here. The performance is also worse [here](http://jsperf.com/rethink-js-inheritance-comparison) but only matters when you create a lot (>1000) of items.
 
+## mixins
+
+Mixins are a common way to encapsulate functionality. With **rethink.js** mixins are pretty easy to achieve:
+
+```javascript
+function Saveable(thing) {
+  thing.save = function() {
+    // code to save the thing
+  };
+}
+
+function User(name) {
+  user = {
+    name: name
+  }
+  Saveable(user);
+}
+
+var john = User('John');
+john.save(); // saves john
+```
+
 ## type-checking
