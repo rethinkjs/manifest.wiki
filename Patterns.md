@@ -124,3 +124,35 @@ john.save(); // saves john
 ```
 
 ## type-checking
+
+In standard javascript you can use `instanceof` to check, what kind of object you deal with. Since we don't use `prototypes` here, we can't rely on `instanceof` here. There a few possibilities to allow the type checking.
+
+The simplest is to annotate a type property on every object.
+
+```javascript
+function User(name) {
+  var user = {
+    type: 'user',
+    name: name
+  };
+}
+
+var john = User('John');
+john.type === 'user'; // true
+john.type === 'tree'; // false
+```
+
+An other way would be to set a boolean property to the object:
+
+```javascript
+function User(name) {
+  var user = {
+    isUser: true,
+    name: name
+  };
+}
+
+var john = User('John');
+john.isUser; // true
+john.isTree; // undefined and therefor falsy
+```
