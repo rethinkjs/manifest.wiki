@@ -38,7 +38,7 @@ var john = User('John');
 john.greet('howdy!'); // logs 'John says "howdy!"' to console
 ```
 
-Pretty straight forward, right? You can hand over the `user.greet`-method as is as a callback, no binding needed. Downside of this is that's it's [slower](http://jsperf.com/rethink-js-constructor-comparison/4) than the upper version. This only kicks in, if you have a lot of items to construct. However, if you're forced to bind the `this`-pointer performance of prototype-based js becomes slower. In **rethink.js** you never need to bind a `this`-pointer.
+Pretty straight forward, right? You can hand over the `user.greet`-method as is as a callback, no binding needed. Downside of this is that's it's [slower](http://jsperf.com/rethink-js-constructor-comparison/4) than the upper version. This only kicks in, if you have a lot of items to construct. However, if you're forced to [bind](http://jsperf.com/rethink-js-constructor-comparison/5) the `this`-pointer performance of prototype-based js becomes slower. In **rethink.js** you never need to bind a `this`-pointer.
 
 We are currently working on a more meaningful performance test. We think the performance loss is not as high in real world use cases since using the constructed instances takes greater space than constructing them.
 
@@ -99,7 +99,7 @@ var john = Pirate('John');
 john.greet(); // logs 'John says "Aye!"' to console
 ```
 
-The readability has much improved here. The performance is also worse [here](http://jsperf.com/rethink-js-inheritance-comparison) but only matters when you create a lot (>1000) of items.
+The readability has much improved here. The performance is also worse [here](http://jsperf.com/rethink-js-inheritance-comparison) but only matters when you create a lot (>1000) of items. Also when you use  [bind](http://jsperf.com/rethink-js-inheritance-comparison/2) rethink is again faster.
 
 ## mixins
 
