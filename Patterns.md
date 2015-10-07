@@ -154,5 +154,5 @@ function User(name) {
 
 var john = User('John');
 john.isUser; // true
-john.isTree; // undefined and therefor falsy
+john.isTree; // undefined and therefore falsey
 ```
