@@ -11,7 +11,7 @@ function User(name) {
   this.name = name;
 }
 
-User.prototype.greet = function(getting) {
+User.prototype.greet = function(greeting) {
   console.log(this.name + ' says "' + (greeting || 'hi!') + '"')
 }
 
@@ -28,7 +28,7 @@ function User(name) {
   var user = {
     name: name
   }
-  user.greet = function(getting) {
+  user.greet = function(greeting) {
     console.log(user.name + ' says "' + (greeting || 'hi!') + '"')
   }
   return user;
@@ -54,7 +54,7 @@ function User(name) {
   this.name = name;
 }
 
-User.prototype.greet = function(getting) {
+User.prototype.greet = function(greeting) {
   console.log(this.name + ' says "' + (greeting || 'hi!') + '"')
 }
 
@@ -80,7 +80,7 @@ function User(name) {
   var user = {
     name: name
   }
-  user.greet = function(getting) {
+  user.greet = function(greeting) {
     console.log(user.name + ' says "' + (greeting || 'hi!') + '"')
   }
   return user;
