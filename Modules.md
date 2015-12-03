@@ -1,0 +1,19 @@
+## Events
+
+* [Smoke-signal](https://github.com/StephanHoyer/smoke-signal)
+
+## Models
+
+
+* [modelz](https://github.com/StephanHoyer/modelz)
+
+## translation
+
+* [translate.js](https://github.com/StephanHoyer/translate.js)
+
+## [Mithril](http://mithril.js.org/)
+
+* [mithril-node-render](https://github.com/StephanHoyer/mithril-node-render)
+* [mithril-query](https://github.com/StephanHoyer/mithril-query)
+
+Feel free to add you library here if it does not use `this`
