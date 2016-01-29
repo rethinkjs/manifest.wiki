@@ -5,7 +5,8 @@
 
 ## Models
 
-* [modelz](https://github.com/StephanHoyer/modelz)
+* [modelz](https://github.com/StephanHoyer/modelz) - build model schemas
+* [vandalize](https://github.com/StephanHoyer/vandalize) - Validation/Sanitisation
 
 
 ## translation
