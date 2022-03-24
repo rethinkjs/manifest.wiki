@@ -71,7 +71,7 @@ var john = new Pirate('John');
 john.greet(); // logs 'John says "aye!"' to console
 ```
 
-And now the version without `prototype` an `new`.
+And now the version without `prototype` and `new`.
 
 ```javascript
 // rethink.js
